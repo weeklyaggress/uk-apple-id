@@ -1,16 +1,16 @@
 # 英国区 Apple ID 怎么获取｜BBC iPlayer 与英区独占应用指南
 
-[英国区 Apple ID 获取与使用指南：英区商店覆盖 BBC iPlayer、ITVX 等英国本土媒体应用，以及大量只在英区上架的金融、交通与体育类 App。本仓库说明英区账号的真实用途、与美区和欧盟区的差别，以及英区独享老号的规格与选购要点。](https://nbid666.com/categories/UK)
+[英国区 Apple ID 获取与使用指南：英区商店覆盖 BBC iPlayer、ITVX 等英国本土媒体应用，以及大量只在英区上架的金融、交通与体育类 App。本仓库说明英区账号的真实用途、与美区和欧盟区的差别，以及英区独享老号的规格与选购要点。](https://gg.tangping.icu/categories/UK)
 
 
 <p align="center"><b>👇 三个都是按钮，点哪个进哪个</b></p>
 
 <p align="center">
-  <a href="https://nbid666.com/categories/UK" title="查看本区独享老号，带密保、可转区、自动发货"><img src="assets/btn_buy.png" alt="立即购买 · 本区独享老号" height="68"></a>
+  <a href="https://gg.tangping.icu/categories/UK" title="查看本区独享老号，带密保、可转区、自动发货"><img src="assets/btn_buy.png" alt="立即购买 · 本区独享老号" height="68"></a>
   <br><br>
   <a href="https://id.tangping.icu/" title="免费共享取号，密码定期轮换，失效自动重置"><img src="assets/btn_free.png" alt="免费共享 · 立即取号" height="68"></a>
   <br><br>
-  <a href="https://nbid666.com/products" title="美港台日韩英土加等全区现货，可对比价格"><img src="assets/btn_all.png" alt="全部地区 · 对比价格" height="68"></a>
+  <a href="https://gg.tangping.icu/products" title="美港台日韩英土加等全区现货，可对比价格"><img src="assets/btn_all.png" alt="全部地区 · 对比价格" height="68"></a>
 </p>
 
 > 最近更新：2026-12-21
@@ -82,8 +82,8 @@ App Store → 右上角头像 → 拉到底 → 退出登录 → 输入账号。
 
 | 渠道 | 地址 | 说明 |
 |---|---|---|
-| **英国区独享老号** | [英国区现货](https://nbid666.com/categories/UK) | 带密保、可转区、自动发货 |
-| **各区老号总览** | [全部商品](https://nbid666.com/products) | 美/港/台/日/韩/英/土等同店可选 |
+| **英国区独享老号** | [英国区现货](https://gg.tangping.icu/categories/UK) | 带密保、可转区、自动发货 |
+| **各区老号总览** | [全部商品](https://gg.tangping.icu/products) | 美/港/台/日/韩/英/土等同店可选 |
 | **免费共享取号** | [实时取号页](https://id.tangping.icu/) | 密码按需获取，失效自动重置 |
 
 本仓库不提供具体账号密码——密码定期轮换，写了也会失效。
@@ -108,7 +108,7 @@ App Store → 右上角头像 → 拉到底 → 退出登录 → 输入账号。
 
 ## 相关资源
 
-- [各区 Apple ID 怎么选（八大区域用途对比）](https://nbid666.com/blog/apple-id-region-guide)
+- [各区 Apple ID 怎么选（八大区域用途对比）](https://gg.tangping.icu/blog/apple-id-region-guide)
 
 ---
 
